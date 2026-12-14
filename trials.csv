@@ -1,2 +1,61 @@
-session,trial,appliance,mode,condition,phone_A,phone_B,surface,distance_cm,audio_filename,acceleration_filename,notes
-
+trial,condition,vibration_rms_m_s2,audio_dBFS,band_438_442_percent,peak_430_450_Hz,note
+SG_00_R1,"Fan on, quiet",0.2320048,-35.615,0.07872,,
+SG_00_R2,"Fan on, quiet",0.2294415,-36.954,0.20668,,
+SG_00_R3,"Fan on, quiet",0.2229976,-37.332,0.67524,,
+SG_01_R1,"Fan on, tone playing",0.2278087,-37.7,7.73501,440.0,
+SG_01_R2,"Fan on, tone playing",0.2195191,-37.823,7.16225,440.0,
+SG_01_R3,"Fan on, tone playing",0.2152132,-32.938,3.1551,440.0,
+SG_02_R1,"Fan fully stopped, tone playing",0.0121422,-38.989,6.98177,440.1,Audio range above 12 dB across seconds.
+SG_02_R2,"Fan fully stopped, tone playing",0.0108941,-37.735,15.79011,440.0,Audio range above 12 dB across seconds.
+SG_02_R3,"Fan fully stopped, tone playing",0.0098776,-45.111,38.63447,440.0,
+SG_03_R1,"Fan fully stopped, quiet",0.010609,-41.166,0.06546,,
+SG_03_R2,"Fan fully stopped, quiet",0.0114356,-46.122,0.06699,,
+SG_03_R3,"Fan fully stopped, quiet",0.0103518,-46.991,0.09611,,
+SG_04_R1,"Fan restarted, quiet",0.1781366,-37.258,0.10336,,
+SG_04_R2,"Fan restarted, quiet",0.1774498,-35.642,0.05537,,
+SG_04_R3,"Fan restarted, quiet",0.3679662,-30.513,0.05095,,Restart vibration higher than the other two repeats.
+FAN_00_R1,Off before speed tests,0.0102425,-36.079,0.26699,,Audio range above 12 dB across seconds.
+FAN_00_R2,Off before speed tests,0.0105971,-39.468,0.53433,,
+FAN_00_R3,Off before speed tests,0.0102498,-40.077,0.55497,,
+FAN_01_R1,Speed setting 1,0.4147667,-33.518,0.10391,,
+FAN_01_R2,Speed setting 1,0.3973845,-33.541,0.141,,
+FAN_01_R3,Speed setting 1,0.405956,-32.736,0.04235,,
+FAN_02_R1,Speed setting 2,0.4943015,-31.198,0.0712,,
+FAN_02_R2,Speed setting 2,0.4559636,-31.105,0.23591,,
+FAN_02_R3,Speed setting 2,0.4836445,-28.06,0.20134,,
+FAN_03_R1,Speed setting 3,0.6886467,-27.74,0.10551,,
+FAN_03_R2,Speed setting 3,0.5724057,-27.226,0.13321,,
+FAN_03_R3,Speed setting 3,0.5987195,-27.371,0.09684,,
+FAN_04_R1,Speed setting 4,0.4873308,-23.124,0.14669,,
+FAN_04_R2,Speed setting 4,0.5098825,-23.352,0.18883,,
+FAN_04_R3,Speed setting 4,0.5775911,-22.217,0.13482,,
+FAN_05_R1,Off after speed tests,0.4539929,-35.554,0.04613,,Elevated after switch-off. Exclude as a stopped reference.
+FAN_05_R2,Off after speed tests,0.4261885,-34.584,0.04621,,Elevated after switch-off. Exclude as a stopped reference.
+FAN_05_R3,Off after speed tests,0.3689567,-35.397,0.058,,Elevated after switch-off. Exclude as a stopped reference.
+TM_00_R1,Off,0.0164601,-45.958,0.25833,,
+TM_00_R2,Off,0.016702,-46.414,0.16683,,
+TM_00_R3,Off,0.0209785,-45.131,0.22075,,
+TM_01_R1,Speed setting 1,0.017655,-25.778,0.00407,,
+TM_01_R2,Speed setting 1,0.0145865,-23.801,0.00187,,
+TM_01_R3,Speed setting 1,0.0164557,-22.567,0.00138,,
+TM_02_R1,Speed setting 2,0.0278287,-21.27,0.00019,,
+TM_02_R2,Speed setting 2,0.0158685,-21.151,0.00051,,
+TM_02_R3,Speed setting 2,0.0467167,-20.04,0.00027,,
+RF_00_R1,Door closed,0.0103808,-44.221,0.04553,,
+RF_00_R2,Door closed,0.0100189,-45.856,0.07107,,
+RF_00_R3,Door closed,0.0101454,-33.806,0.01761,,Audio range above 12 dB across seconds.
+RF_01_R1,Door open,0.0099849,-43.767,0.20093,,
+RF_01_R2,Door open,0.0109758,-38.625,0.03583,,
+RF_01_R3,Door open,0.0104649,-37.311,0.02806,,Audio range above 12 dB across seconds.
+WM_00_R1,Off before cycle,0.0134591,-38.667,0.11651,,
+WM_00_R2,Off before cycle,0.0102326,-40.913,0.14924,,
+WM_00_R3,Off before cycle,0.0101835,-41.709,0.10862,,
+WM_01_R1,On,0.0109069,-30.036,0.03286,,
+WM_01_R2,On,0.0103855,-32.04,0.04731,,
+WM_01_R3,On,0.0107047,-31.958,0.0457,,
+WM_02_R1,Spinning,0.0116879,-26.775,0.01946,,
+WM_02_R2,Spinning,0.0117158,-27.378,0.03667,,
+WM_02_R3,Spinning,0.010138,-23.33,0.03355,,
+WM_03_R1,Off after cycle,0.0105075,-32.9,0.02858,,Audio range above 12 dB across seconds.
+WM_03_R2,Off after cycle,0.0103186,-41.468,0.1912,,
+WM_03_R3,Off after cycle,0.0102084,-37.799,0.17979,,
